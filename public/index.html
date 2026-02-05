@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevFlow | Blog Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo"><h2 style="margin:0; cursor:pointer" onclick="location.reload()">OSEKI_AITU 🚀</h2></div>
+        <div id="nav-user"></div>
+    </nav>
+
+    <div class="container">
+        <div id="auth-page">
+            <div class="card" style="max-width: 400px; margin: auto;">
+                <h2 id="auth-title">Добро пожаловать</h2>
+                <input type="text" id="reg-name" placeholder="Ваше имя">
+                <input type="email" id="auth-email" placeholder="Email">
+                <input type="password" id="auth-password" placeholder="Пароль">
+                <button onclick="handleAuth()">Продолжить</button>
+                <button class="btn-secondary" onclick="toggleAuthMode()" id="toggle-btn">У меня уже есть аккаунт</button>
+            </div>
+        </div>
+
+        <div id="feed-page" class="hidden">
+            <div class="card">
+                <h3>✍️ Создать новый пост</h3>
+                <input type="text" id="post-title" placeholder="Заголовок истории...">
+                <textarea id="post-body" rows="4" placeholder="О чем вы думаете?"></textarea>
+                <button onclick="createPost()">Опубликовать в ленту</button>
+            </div>
+
+            <h2 style="color: #111827">Последние новости</h2>
+            <div id="blog-list">
+                </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
